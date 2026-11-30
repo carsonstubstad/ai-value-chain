@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-23T17:53:30+00:00",
+ "run_at": "2026-11-30T18:56:23+00:00",
  "sec": {
   "asml": {
    "ticker": "ASML",
@@ -515,7 +515,7 @@
   },
   "nvidia": {
    "url": "https://www.nvidia.com/",
-   "status": 500,
+   "status": 200,
    "final_url": "https://www.nvidia.com/en-us/"
   },
   "amd": {
@@ -671,7 +671,7 @@
   "xai": {
    "url": "https://x.ai/",
    "status": 200,
-   "final_url": "https://x.ai/"
+   "final_url": "https://spacexsi.com/"
   },
   "mistral": {
    "url": "https://mistral.ai/",
