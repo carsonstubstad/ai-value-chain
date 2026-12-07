@@ -1,5 +1,5 @@
 {
- "run_at": "2026-11-30T18:56:23+00:00",
+ "run_at": "2026-12-07T18:59:19+00:00",
  "sec": {
   "asml": {
    "ticker": "ASML",
@@ -464,32 +464,15 @@
   },
   "brookfield": {
    "ticker": "BN",
-   "cik": "0001001085",
-   "sec_name": "BROOKFIELD Corp /ON/",
+   "cik": "0002161815",
+   "sec_name": "Brookfield Corp Ltd.",
    "tickers": [
-    "BN",
-    "BAMGF",
-    "BAMKF",
-    "BKAMF",
-    "BKFAF",
-    "BKFDF",
-    "BKFOF",
-    "BNH",
-    "BNJ",
-    "BRCFF",
-    "BRFAF",
-    "BRFCF",
-    "BROXF",
-    "BRPSF",
-    "BXDIF"
+    "BN"
    ],
    "sic": "Opeators of  Nonresidential Buildings",
-   "incorporated": "Ontario, Canada",
-   "business_address": "Ontario, Canada",
-   "latest_annual": {
-    "form": "40-F",
-    "filed": "2026-03-18"
-   }
+   "incorporated": "Bermuda",
+   "business_address": "NY",
+   "latest_annual": null
   }
  },
  "websites": {
