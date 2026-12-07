@@ -1,6 +1,6 @@
 {
- "run_at": "2026-11-30T18:57:41+00:00",
- "since": "2026-11-22",
+ "run_at": "2026-12-07T19:01:48+00:00",
+ "since": "2026-11-29",
  "cap": 30,
  "stale": {
   "days": 90,
@@ -9,97 +9,29 @@
  },
  "candidates": [
   {
-   "form": "6-K",
-   "filed": "2026-11-23",
-   "accession": "0001973239-26-000155",
-   "doc": "arm-20261123.htm",
-   "items": "",
-   "company": "arm",
-   "url": "https://www.sec.gov/Archives/edgar/data/1973239/000197323926000155/arm-20261123.htm",
-   "exhibits": [
-    "ex991pressrelease.htm"
-   ],
-   "partners": [
-    "softbank"
-   ],
-   "passages": [
-    "tment to Lead Company’s Next Phase of Growth CAMBRIDGE, England, Nov. 23, 2026 – Arm CEO Rene Haas today affirmed his long-term commitment to leading the company through its next phase of growth, supported by a new agreement extending through 2033. Haas will also assume the role of Vice Chairman of SoftBank Group, effective December 1, 2026. Under Haas’ leadership, Arm has expanded its role in the global computing ecosystem, positioning the company at the center of the AI transformation. As AI drives unprecedented demand for computing, Arm has an extraordinary opportunity to extend its leadership and become"
-   ],
-   "money": false
-  },
-  {
-   "form": "6-K",
-   "filed": "2026-11-25",
-   "accession": "0001046179-26-000805",
-   "doc": "tsm-monthend6kx20261125.htm",
-   "items": "",
-   "company": "tsmc",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000805/tsm-monthend6kx20261125.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": true
-  },
-  {
    "form": "8-K",
-   "filed": "2026-11-24",
-   "accession": "0001193125-26-475973",
-   "doc": "d91615d8k.htm",
+   "filed": "2026-12-04",
+   "accession": "0001104659-26-134848",
+   "doc": "tm2631152d1_8k.htm",
    "items": "8.01,9.01",
-   "company": "alphabet",
-   "url": "https://www.sec.gov/Archives/edgar/data/1652044/000119312526475973/d91615d8k.htm",
-   "exhibits": [],
+   "company": "amazon",
+   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+   "exhibits": [
+    "tm2631152d1_ex99-1.htm",
+    "tm2631152d1_ex99-2.htm"
+   ],
    "partners": [],
    "passages": [],
    "money": true
   },
   {
-   "form": "6-K",
-   "filed": "2026-11-25",
-   "accession": "0001046179-26-000807",
-   "doc": "tsm-dividendadjustmentx202.htm",
-   "items": "",
-   "company": "tsmc",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000807/tsm-dividendadjustmentx202.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": false
-  },
-  {
    "form": "8-K",
-   "filed": "2026-11-24",
-   "accession": "0001571996-26-000050",
-   "doc": "dell-20261124.htm",
+   "filed": "2026-12-02",
+   "accession": "0001108524-26-000258",
+   "doc": "crm-20261202.htm",
    "items": "2.02,9.01",
-   "company": "dell",
-   "url": "https://www.sec.gov/Archives/edgar/data/1571996/000157199626000050/dell-20261124.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": false
-  },
-  {
-   "form": "8-K",
-   "filed": "2026-11-23",
-   "accession": "0001045810-26-000090",
-   "doc": "nvda-20261122.htm",
-   "items": "5.02,9.01",
-   "company": "nvidia",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000090/nvda-20261122.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": false
-  },
-  {
-   "form": "8-K",
-   "filed": "2026-11-23",
-   "accession": "0001628280-26-075541",
-   "doc": "meta-20261118.htm",
-   "items": "8.01",
-   "company": "meta",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026075541/meta-20261118.htm",
+   "company": "salesforce",
+   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm",
    "exhibits": [],
    "partners": [],
    "passages": [],
@@ -107,5 +39,5 @@
   }
  ],
  "errors": {},
- "found": 7
+ "found": 2
 }
