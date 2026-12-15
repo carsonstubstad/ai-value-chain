@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-07T19:01:48+00:00",
- "since": "2026-11-29",
+ "run_at": "2026-12-15T01:19:51+00:00",
+ "since": "2026-12-07",
  "cap": 30,
  "stale": {
   "days": 90,
@@ -10,28 +10,179 @@
  "candidates": [
   {
    "form": "8-K",
-   "filed": "2026-12-04",
-   "accession": "0001104659-26-134848",
-   "doc": "tm2631152d1_8k.htm",
-   "items": "8.01,9.01",
-   "company": "amazon",
-   "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm",
+   "filed": "2026-12-14",
+   "accession": "0001193125-26-495937",
+   "doc": "orcl-20261214.htm",
+   "items": "2.02,8.01,9.01",
+   "company": "oracle",
+   "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-20261214.htm",
    "exhibits": [
-    "tm2631152d1_ex99-1.htm",
-    "tm2631152d1_ex99-2.htm"
+    "orcl-ex99_1.htm"
+   ],
+   "partners": [
+    "meta"
+   ],
+   "passages": [
+    "on-GAAP earnings per share of $2.04. Excluding a one-time gain in Q2 FY26 1 non-GAAP earnings rose 33% in USD and constant currency • Remaining Performance Obligations or RPO up $115 billion year-over-year to $638 billion • New Cloud Infrastructure contracts totaling $42 billion signed with Google, Meta and other customers during the quarter • Completed gigawatt-scale AI datacenter ahead of schedule in Abilene, Texas AUSTIN, Texas, December 14, 2026 -- Oracle Corporation (NYSE: ORCL) today announced Q2 FY27 results with strong revenue and profit growth. Total quarterly revenues increased 38% to $2",
+    "tive $5 billion. Remaining Performance Obligations Remaining Performance Obligations, or RPO, ended the quarter at $638 billion, up $115 billion year-over-year. Customer demand remained very strong. During the quarter, new Cloud Infrastructure contracts totaling $42 billion were signed with Google, Meta and several other customers. Capital Investment Program and Capital Funding During Q2 FY 2027, Oracle completed concurrent underwritten public offerings of common stock and senior notes, raising $20 billion in combined gross proceeds. The offerings comprised approximately $10 billion from the issua"
+   ],
+   "money": true
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-12-14",
+   "accession": "0001769628-26-000496",
+   "doc": "crwv-20261211.htm",
+   "items": "1.01,2.03,7.01,9.01",
+   "company": "coreweave",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000496/crwv-20261211.htm",
+   "exhibits": [
+    "ex991ddtl45.htm"
    ],
    "partners": [],
    "passages": [],
    "money": true
   },
   {
+   "form": "6-K",
+   "filed": "2026-12-10",
+   "accession": "0001046179-26-000870",
+   "doc": "tsm-revenue20261210.htm",
+   "items": "",
+   "company": "tsmc",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
+   "exhibits": [],
+   "partners": [],
+   "passages": [],
+   "money": true
+  },
+  {
    "form": "8-K",
-   "filed": "2026-12-02",
-   "accession": "0001108524-26-000258",
-   "doc": "crm-20261202.htm",
-   "items": "2.02,9.01",
-   "company": "salesforce",
-   "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-20261202.htm",
+   "filed": "2026-12-09",
+   "accession": "0001045810-26-000100",
+   "doc": "nvda-20261207.htm",
+   "items": "5.02",
+   "company": "nvidia",
+   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
+   "exhibits": [],
+   "partners": [],
+   "passages": [],
+   "money": true
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-12-09",
+   "accession": "0001193125-26-492021",
+   "doc": "d158533d8k.htm",
+   "items": "1.01,2.03,9.01",
+   "company": "digital-realty",
+   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526492021/d158533d8k.htm",
+   "exhibits": [],
+   "partners": [],
+   "passages": [],
+   "money": true
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-12-09",
+   "accession": "0001769628-26-000490",
+   "doc": "crwv-20261207.htm",
+   "items": "8.01,9.01",
+   "company": "coreweave",
+   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
+   "exhibits": [],
+   "partners": [],
+   "passages": [],
+   "money": true
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-12-09",
+   "accession": "0001730168-26-000089",
+   "doc": "avgo-20261209.htm",
+   "items": "2.02,8.01,9.01",
+   "company": "broadcom",
+   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
+   "exhibits": [
+    "avgo-11012026x8kxex99.htm"
+   ],
+   "partners": [],
+   "passages": [],
+   "money": true
+  },
+  {
+   "form": "8-K/A",
+   "filed": "2026-12-11",
+   "accession": "0001868275-26-000130",
+   "doc": "ceg-20261207.htm",
+   "items": "5.02,9.01",
+   "company": "constellation",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/ceg-20261207.htm",
+   "exhibits": [],
+   "partners": [],
+   "passages": [],
+   "money": false
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-12-09",
+   "accession": "0001193125-26-492053",
+   "doc": "d189247d8k.htm",
+   "items": "5.07",
+   "company": "microsoft",
+   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
+   "exhibits": [],
+   "partners": [],
+   "passages": [],
+   "money": false
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-12-09",
+   "accession": "0001868275-26-000125",
+   "doc": "ceg-20261209.htm",
+   "items": "5.02,9.01",
+   "company": "constellation",
+   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
+   "exhibits": [],
+   "partners": [],
+   "passages": [],
+   "money": false
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-12-08",
+   "accession": "0001628280-26-077948",
+   "doc": "meta-20261203.htm",
+   "items": "5.02",
+   "company": "meta",
+   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
+   "exhibits": [],
+   "partners": [],
+   "passages": [],
+   "money": false
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-12-08",
+   "accession": "0000002488-26-000223",
+   "doc": "amd-20261202.htm",
+   "items": "5.02",
+   "company": "amd",
+   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
+   "exhibits": [],
+   "partners": [],
+   "passages": [],
+   "money": false
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-12-07",
+   "accession": "0001193125-26-489658",
+   "doc": "d196243d8k.htm",
+   "items": "5.02",
+   "company": "coherent",
+   "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm",
    "exhibits": [],
    "partners": [],
    "passages": [],
@@ -39,5 +190,5 @@
   }
  ],
  "errors": {},
- "found": 2
+ "found": 13
 }
