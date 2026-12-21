@@ -1,6 +1,6 @@
 {
- "run_at": "2026-12-15T01:19:51+00:00",
- "since": "2026-12-07",
+ "run_at": "2026-12-21T14:53:09+00:00",
+ "since": "2026-12-13",
  "cap": 30,
  "stale": {
   "days": 90,
@@ -30,6 +30,55 @@
   },
   {
    "form": "8-K",
+   "filed": "2026-12-21",
+   "accession": "0001140361-26-048913",
+   "doc": "ef20088225_8k.htm",
+   "items": "7.01,9.01",
+   "company": "vistra",
+   "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126048913/ef20088225_8k.htm",
+   "exhibits": [
+    "ef20088225_ex99-1.htm"
+   ],
+   "partners": [
+    "amazon"
+   ],
+   "passages": [
+    "iod for complying with any new or revised financial accounting standards provided pursuant to Section 13(a) of the Exchange Act. ☐ Item 7.01 Regulation FD Disclosure. In December 2026, Vistra Corp. (“Vistra” or the “Company”) announced that it has entered into a 20-year agreement (“Agreement”) with Amazon, pursuant to which the Company has agreed to supply Amazon with a total of 1,872 MW of carbon-free energy, capacity, and attributes from the Company’s Beaver Valley nuclear power plant. The Agreement begins January 1, 2027 and ramps fully by January 1, 2029. The Company also entered into a Funding Development Agreement (“FDA”) with Amazon to evaluate the feasibility of constructing a 960-MW X-energy Inc. (Nasdaq:XE) small modular nuclear reactor project at the Beaver Valley site, along with a Joint Development Agreement (“JDA”) with X-energy. The FDA and JDA cover development activities and feasibility work and require minimal inves",
+    "its behalf by the undersigned thereunto duly authorized. Vistra Corp. Dated: December 21, 2026 /s/ Kristopher E. Moldovan Name: Kristopher E. Moldovan Title: Executive Vice President and Chief Financial Officer   EX-99 5 ef20088225_ex99-1.htm EXHIBIT 99.1 NEWS RELEASE FOR IMMEDIATE RELEASE Vistra, Amazon, and X-energy Partner to Advance Development of 1-Gigawatt Advanced Nuclear Project in PJM Potential 12-unit Xe-100 SMR plant would add 960 megawatts of carbon-free capacity to PJM grid and Vistra’s nuclear portfolio Separate long-term agreement with Amazon supports continued operation of Vistra’s Beaver Valley Nuclear Power Plant in Pennsylvania IRVING, Texas — Dec. 21, 2026 — Vistra (NYSE: VST), Amazon (Nasdaq: AMZN), and X-energy (Nasdaq: XE) today announced commercial agreements to begin the feasibility determination for the development of new advanced nuclear energy at Vistra’s Beaver Valley Nuclear Power Plant in Shippingport, Pennsylvania. The companies are targeting 960 MW of new, carbon-free capacity for the PJM regional grid by advancing commercial project activities for a 12-unit Xe-100 small modular reactor facility toward a final investment decision. Under a Joint Development Agreement, Vistra and X-energy will pursue development of a potential 12-unit Xe-100 plant at the site. Amazon will support the project’s development through a funding agreement with Vistra. Upon a feasibility determination, Amazon would enter into a long-term purchase agreement for power from the new facility once operational. Additionally, Amazon has signed a separate 20-year power purchase agreement for Beaver Valley’s existing capacity of nearly 1,900 MW. Together, the agreements put both the existing plant and the proposed new X-energy units on a strong commercial foundation, while ensuring that the electricity generated from both facilities will flow into the PJM grid for all users. Along with the 140-MW uprate project at Beaver Valley that Vistra announced in January 2026, Amazon’s two-decade power purchase agreement with Vistra supports the continued operation of Beaver Valley and ensures significant long-term benefits to Beaver County, western Pennsylvania, and the Commonwealth. This includes sustaining jobs for years to come, supporting economic growth, and reinforcing P",
+    "SMR facility is expected to create up to 1,000 construction jobs and more than 100 permanent positions once operational. Vistra News Release “At Vistra, meeting our customers' needs and being a good corporate citizen in the communities where we operate go hand in hand. Our expanded partnership with Amazon is the latest example of that commitment,” said Jim Burke, president and CEO of Vistra . “We are providing innovative solutions for our customer, while bringing about tremendous national, state, and local benefits, including enhancing grid reliability, America’s economic competitiveness and nationa"
+   ],
+   "money": false
+  },
+  {
+   "form": "6-K",
+   "filed": "2026-12-17",
+   "accession": "0001046179-26-000878",
+   "doc": "a20261217.htm",
+   "items": "",
+   "company": "tsmc",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000878/a20261217.htm",
+   "exhibits": [],
+   "partners": [],
+   "passages": [],
+   "money": true
+  },
+  {
+   "form": "8-K",
+   "filed": "2026-12-17",
+   "accession": "0000723125-26-000042",
+   "doc": "mu-20261217.htm",
+   "items": "2.02,9.01",
+   "company": "micron",
+   "url": "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/mu-20261217.htm",
+   "exhibits": [
+    "a2027q1ex991-pressrelease.htm"
+   ],
+   "partners": [],
+   "passages": [],
+   "money": true
+  },
+  {
+   "form": "8-K",
    "filed": "2026-12-14",
    "accession": "0001769628-26-000496",
    "doc": "crwv-20261211.htm",
@@ -45,144 +94,12 @@
   },
   {
    "form": "6-K",
-   "filed": "2026-12-10",
-   "accession": "0001046179-26-000870",
-   "doc": "tsm-revenue20261210.htm",
+   "filed": "2026-12-16",
+   "accession": "0001046179-26-000876",
+   "doc": "tsmcazagm20261216.htm",
    "items": "",
    "company": "tsmc",
-   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000870/tsm-revenue20261210.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": true
-  },
-  {
-   "form": "8-K",
-   "filed": "2026-12-09",
-   "accession": "0001045810-26-000100",
-   "doc": "nvda-20261207.htm",
-   "items": "5.02",
-   "company": "nvidia",
-   "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000100/nvda-20261207.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": true
-  },
-  {
-   "form": "8-K",
-   "filed": "2026-12-09",
-   "accession": "0001193125-26-492021",
-   "doc": "d158533d8k.htm",
-   "items": "1.01,2.03,9.01",
-   "company": "digital-realty",
-   "url": "https://www.sec.gov/Archives/edgar/data/1297996/000119312526492021/d158533d8k.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": true
-  },
-  {
-   "form": "8-K",
-   "filed": "2026-12-09",
-   "accession": "0001769628-26-000490",
-   "doc": "crwv-20261207.htm",
-   "items": "8.01,9.01",
-   "company": "coreweave",
-   "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000490/crwv-20261207.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": true
-  },
-  {
-   "form": "8-K",
-   "filed": "2026-12-09",
-   "accession": "0001730168-26-000089",
-   "doc": "avgo-20261209.htm",
-   "items": "2.02,8.01,9.01",
-   "company": "broadcom",
-   "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-20261209.htm",
-   "exhibits": [
-    "avgo-11012026x8kxex99.htm"
-   ],
-   "partners": [],
-   "passages": [],
-   "money": true
-  },
-  {
-   "form": "8-K/A",
-   "filed": "2026-12-11",
-   "accession": "0001868275-26-000130",
-   "doc": "ceg-20261207.htm",
-   "items": "5.02,9.01",
-   "company": "constellation",
-   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000130/ceg-20261207.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": false
-  },
-  {
-   "form": "8-K",
-   "filed": "2026-12-09",
-   "accession": "0001193125-26-492053",
-   "doc": "d189247d8k.htm",
-   "items": "5.07",
-   "company": "microsoft",
-   "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526492053/d189247d8k.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": false
-  },
-  {
-   "form": "8-K",
-   "filed": "2026-12-09",
-   "accession": "0001868275-26-000125",
-   "doc": "ceg-20261209.htm",
-   "items": "5.02,9.01",
-   "company": "constellation",
-   "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000125/ceg-20261209.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": false
-  },
-  {
-   "form": "8-K",
-   "filed": "2026-12-08",
-   "accession": "0001628280-26-077948",
-   "doc": "meta-20261203.htm",
-   "items": "5.02",
-   "company": "meta",
-   "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026077948/meta-20261203.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": false
-  },
-  {
-   "form": "8-K",
-   "filed": "2026-12-08",
-   "accession": "0000002488-26-000223",
-   "doc": "amd-20261202.htm",
-   "items": "5.02",
-   "company": "amd",
-   "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000223/amd-20261202.htm",
-   "exhibits": [],
-   "partners": [],
-   "passages": [],
-   "money": false
-  },
-  {
-   "form": "8-K",
-   "filed": "2026-12-07",
-   "accession": "0001193125-26-489658",
-   "doc": "d196243d8k.htm",
-   "items": "5.02",
-   "company": "coherent",
-   "url": "https://www.sec.gov/Archives/edgar/data/820318/000119312526489658/d196243d8k.htm",
+   "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000876/tsmcazagm20261216.htm",
    "exhibits": [],
    "partners": [],
    "passages": [],
@@ -190,5 +107,5 @@
   }
  ],
  "errors": {},
- "found": 13
+ "found": 6
 }
